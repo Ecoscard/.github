@@ -1,17 +1,24 @@
-<p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Ecoscard: downloads e documentação">
-</p>
+[![hub.ecoscard](https://raw.githubusercontent.com/Ecoscard/.github/HEAD/profile/assets/hub-ecoscard-banner.png)](https://ecoscard.github.io/ecoscard-hub-web/)
 
-<p align="center">
-  <a href="https://github.com/Ecoscard/ecoscard-downloads"><img src="./assets/card-downloads.svg" width="100%" alt="Downloads: ecoscard-downloads"></a>
-  <a href="https://github.com/Ecoscard/ecoscard-downloads#treinamento"><img src="./assets/card-treinamento.svg" width="100%" alt="Treinamento: manuais e vídeos"></a>
-</p>
+[**Abrir hub.ecoscard**](https://ecoscard.github.io/ecoscard-hub-web/) · [Início Ecoscard](https://github.com/Ecoscard)
 
-### Treinamento
+# Clientes e parceiros
 
-Manual em PDF e vídeo legendado de cada módulo do Ecos Cloud vHSM Dashboard:
+| O que você precisa fazer? | Acesso |
+| --- | --- |
+| Consultar um manual ou assistir a uma aula | [Treinamentos da Ecoscard](https://github.com/Ecoscard/ecoscard-downloads#treinamento) |
+| Baixar uma aplicação | [Downloads por produto](https://github.com/Ecoscard/ecoscard-downloads) |
+| Procurar uma versão específica ou conferir o SHA-256 | [Histórico de releases](https://github.com/Ecoscard/ecoscard-downloads/releases) |
 
-- [Key Lifecycle KMIP](https://github.com/Ecoscard/ecoscard-downloads#key-lifecycle-kmip): chaves simétricas e assimétricas, cerimônia de chaves e gestão de chaves no vHSM.
-- [Ecos Company](https://github.com/Ecoscard/ecoscard-downloads#ecos-company): usuários, provedores de identidade, autenticação, políticas e Syslog.
-- [DataPrep](https://github.com/Ecoscard/ecoscard-downloads#dataprep): cadastros, templates, certificados EMV e projetos de preparação de dados.
-- [Audit](https://github.com/Ecoscard/ecoscard-downloads#audit): consulta da trilha de auditoria, filtros, detalhes dos eventos e exportação do relatório.
+## Treinamentos por módulo
+
+Cada módulo do Ecos Cloud vHSM Dashboard reúne manual em PDF, vídeo de treinamento e legendas.
+
+| Módulo | Conteúdo |
+| --- | --- |
+| [Key Lifecycle KMIP](https://github.com/Ecoscard/ecoscard-downloads#key-lifecycle-kmip) | Gerenciamento de chaves simétricas e assimétricas e cerimônias de chaves no vHSM. |
+| [Ecos Company](https://github.com/Ecoscard/ecoscard-downloads#ecos-company) | Usuários, provedores de identidade, autenticação, políticas e Syslog. |
+| [DataPrep](https://github.com/Ecoscard/ecoscard-downloads#dataprep) | Templates, certificados EMV e projetos de preparação de dados. |
+| [Audit](https://github.com/Ecoscard/ecoscard-downloads#audit) | Consulta, filtros e exportação de eventos de auditoria. |
+| [PIX e SPB P11](https://github.com/Ecoscard/ecoscard-downloads#pix-e-spb-p11) | Geração de CSR, importação e consulta de certificados na versão P11. |
+| [PIX e SPB KMIP](https://github.com/Ecoscard/ecoscard-downloads#pix-e-spb-kmip) | Geração de CSR, certificados em PFX e consulta de validade na versão KMIP. |
