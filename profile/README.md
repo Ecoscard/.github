@@ -13,6 +13,12 @@ Escolha um módulo do Ecos Cloud vHSM Dashboard para acessar o manual em PDF, o 
 
 <table>
   <tr>
+    <td colspan="3" align="center" valign="middle">
+      <a href="https://ecoscard.github.io/ecoscard-hub-web/#key-lifecycle-p11"><img src="https://raw.githubusercontent.com/Ecoscard/.github/main/profile/assets/produtos/cryptoserver-p11.png" width="72" alt=""><br><strong>Key Lifecycle P11</strong></a><br>
+      <sub>Cerimônias e inserção de chave em outro HSM</sub>
+    </td>
+  </tr>
+  <tr>
     <td width="33%" align="center" valign="top">
       <a href="https://ecoscard.github.io/ecoscard-hub-web/#key-lifecycle-kmip"><picture><source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Ecoscard/.github/main/profile/assets/produtos/key-lifecycle-kmip.png"><img src="https://raw.githubusercontent.com/Ecoscard/.github/main/profile/assets/produtos/faixa-key-lifecycle-kmip.png" alt="" width="456"></picture><br><strong>Key Lifecycle KMIP</strong></a><br>
       <sub>Chaves e cerimônias no vHSM</sub>
